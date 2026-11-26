@@ -66,7 +66,7 @@ export default function SignupForm() {
         {...register("identifier")}
       />
       <Field
-        label="Surname"
+        label="Full Name"
         icon={<User className="h-5 w-5 text-muted" />}
         type="text"
         autoComplete="family-name"

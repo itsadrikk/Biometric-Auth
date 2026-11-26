@@ -38,7 +38,7 @@ const dob = z
 const surname = z
   .string()
   .trim()
-  .min(2, 'Surname must be at least 2 characters')
+  .min(2, 'Full Name must be at least 2 characters')
   .regex(/^[\p{L}][\p{L}' -]*$/u, 'Use letters only');
 
 export const pin = z.string().regex(/^\d{6}$/, 'PIN must be exactly 6 digits');
