@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-primary: #0f5558;
+  --color-primary-hover: #0b4548;
+  --color-navy: #102b40;
+  --color-page: #eaf3f8;
+  --color-surface: #f8fbfd;
+  --color-soft-blue: #c4deec;
+  /* --color-soft-blue: #d5e7ef; */
+  --color-border: #c5d8e4;
+  --color-muted: #a7c5d4;
+}
+
+body {
+  @apply bg-page text-navy antialiased;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-muted);
+  outline-offset: 2px;
+}
